@@ -1,4 +1,4 @@
-## $Id: Makefile.am 81341 2026-11-28 20:16:06Z karl $
+## $Id: Makefile.am 81389 2026-12-02 17:43:35Z karl $
 ## Makefile.am for the TeX Live subdirectory texk/texlive/linked_scripts/
 ##
 ## Copyright 2016-2026 Karl Berry <tex-live@tug.org>
@@ -132,11 +132,9 @@ texmf_other_scripts = \
 	cluttex/cluttex.lua \
 	context/perl/mptopdf.pl \
 	convbkmk/convbkmk.rb \
+	crossrefware/addbibinfo.pl \
 	crossrefware/bbl2bib.pl \
-	crossrefware/bibdoiadd.pl \
-	crossrefware/bibmradd.pl \
 	crossrefware/biburl2doi.pl \
-	crossrefware/bibzbladd.pl \
 	crossrefware/ltx2crossrefxml.pl \
 	ctan-o-mat/ctan-o-mat.pl \
 	ctanify/ctanify \
@@ -289,8 +287,14 @@ nobase_dist_texmf_scripts_SCRIPTS = \
 	$(texmf_shell_scripts) \
 	$(texmf_other_scripts)
 
-## Symlinks within $(bindir): FILE:LINK here means "ln -s FILE LINK" is done.
+# Symlinks within $(bindir): FILE:LINK here means "ln -s FILE LINK" is done.
+# When adding/removing/changing anything here, must also update ctan2tds
+# (the doscripts fn). Please fix! ctan2tds should read this Makefile[.am]
+# or the scripts-targets.lst file.
 bin_links = \
+	addbibinfo:bibdoiadd \
+	addbibinfo:bibmradd \
+	addbibinfo:bibzbladd \
 	allcm:allec \
 	cluttex:clxelatex \
 	cluttex:cllualatex \
