@@ -1,4 +1,4 @@
-## $Id: Makefile.am 81389 2026-12-02 17:43:35Z karl $
+## $Id: Makefile.am 81412 2026-12-03 22:56:14Z karl $
 ## Makefile.am for the TeX Live subdirectory texk/texlive/linked_scripts/
 ##
 ## Copyright 2016-2026 Karl Berry <tex-live@tug.org>
@@ -242,7 +242,6 @@ texmf_other_scripts = \
 	srcredact/srcredact.pl \
 	sty2dtx/sty2dtx.pl \
 	svn-multi/svn-multi.pl \
-	tenkana/tenkana.py \
 	tex4ebook/tex4ebook \
 	texblend/texblend \
 	texchanges/texchanges-merge.py \
