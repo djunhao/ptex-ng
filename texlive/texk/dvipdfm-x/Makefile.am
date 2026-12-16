@@ -1,4 +1,4 @@
-## $Id: Makefile.am 81514 2026-12-11 11:41:41Z munepi $
+## $Id: Makefile.am 81585 2026-12-16 08:08:19Z munepi $
 ## Makefile.am for the TeX Live subdirectory texk/dvipdfm-x/
 ##
 ## Copyright 2015-2026 Karl Berry <tex-live@tug.org>
@@ -251,6 +251,7 @@ TESTS += dvipdfmx-lmr0.test dvipdfmx-lmr1.test
 TESTS += dvipdfmx-ttf0.test
 TESTS += dvipdfmx-color.test
 TESTS += dvipdfmx-colorstack.test
+TESTS += dvipdfmx-colorovf.test
 TESTS += dvipdfmx-spot.test
 TESTS += dvipdfmx-mpclip.test
 TESTS += dvipdfmx-bmp.test
@@ -263,6 +264,7 @@ xdvipdfmx.log xdvipdfm-ann.log xdvipdfm-bad.log xdvipdfm-bb.log \
 	dvipdfmx-ttf0.log \
 	dvipdfmx-color.log \
 	dvipdfmx-colorstack.log \
+	dvipdfmx-colorovf.log \
 	dvipdfmx-spot.log \
 	dvipdfmx-mpclip.log \
 	dvipdfmx-bmp.log: \
@@ -359,6 +361,9 @@ DISTCLEANFILES += color_stack.pdf
 ## dvipdfmx-colorstack.test
 EXTRA_DIST += tests/colorstack_coexist.dvi tests/colorstack_coexist.tex
 DISTCLEANFILES += colorstack_coexist.pdf
+## dvipdfmx-colorovf.test
+EXTRA_DIST += tests/colorstack_overflow.dvi tests/colorstack_overflow.tex
+DISTCLEANFILES += colorstack_overflow.pdf
 ## dvipdfmx-spot.test
 EXTRA_DIST += tests/spot_doublefree.dvi tests/spot_doublefree.tex
 DISTCLEANFILES += spot_doublefree.pdf
