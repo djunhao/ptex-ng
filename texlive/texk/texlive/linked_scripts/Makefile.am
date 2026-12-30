@@ -1,4 +1,4 @@
-## $Id: Makefile.am 81703 2026-12-23 20:06:02Z karl $
+## $Id: Makefile.am 81806 2026-12-30 01:02:34Z karl $
 ## Makefile.am for the TeX Live subdirectory texk/texlive/linked_scripts/
 ##
 ## Copyright 2016-2026 Karl Berry <tex-live@tug.org>
@@ -112,7 +112,6 @@ texmf_other_scripts = \
 	aomart/aom-fullref.pl \
 	arara/arara.sh \
 	attachfile2/pdfatfi.pl \
-	authorindex/authorindex \
 	bib2gls/bib2gls.sh \
 	bib2gls/convertgls2bib.sh \
 	bib2gls/datatool2bib.sh \
@@ -238,7 +237,6 @@ texmf_other_scripts = \
 	show-pdf-tags/show-pdf-tags.lua \
 	spanish-mathml-intent/spmmli-tool.lua \
 	spix/spix.py \
-	splitindex/splitindex.pl \
 	sqltex/sqltex \
 	srcredact/srcredact.pl \
 	sty2dtx/sty2dtx.pl \
